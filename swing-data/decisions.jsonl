@@ -85120,3 +85120,8 @@
 {"ts": "2026-11-29T14:53:06+08:00", "epoch": 1795935186.826, "agent": "swing", "event": "pos_read_fail", "msg": "读持仓失败，本轮不记账、不平仓、不开新仓: [50119] API key doesn't exist http=401 path=/api/v5/account/positions"}
 {"ts": "2026-11-29T14:53:06+08:00", "epoch": 1795935186.826, "agent": "main", "event": "stop", "msg": "到达运行时长，波段持仓保留在交易所（止损止盈仍挂着）"}
 {"ts": "2026-11-29T14:53:06+08:00", "epoch": 1795935186.827, "agent": "main", "event": "run_activity", "msg": "本轮开平汇总：无开仓，无平仓。平仓 0 笔，净盈亏 +0.00"}
+{"ts": "2026-11-29T22:21:23+08:00", "epoch": 1795962083.288, "agent": "main", "event": "mode", "msg": "OKX 模拟盘模式 (x-simulated-trading: 1)"}
+{"ts": "2026-11-29T22:21:23+08:00", "epoch": 1795962083.501, "agent": "universe", "event": "instruments", "msg": "OKX SWAP 196 条，其中可映射加密 106、股票类 live USDT 永续 0，instCategory 计数 {'1': 132, '3': 56, '4': 8}"}
+{"ts": "2026-11-29T22:21:23+08:00", "epoch": 1795962083.673, "agent": "universe", "event": "ready", "msg": "自动交易池：仅市值前排 USDT 永续（ENABLE_US_STOCKS=0）。共 30 个（加密 30，股票永续 0），来源 coingecko+okx", "source": "coingecko+okx", "crypto": 30, "stocks": 0, "symbols": 30}
+{"ts": "2026-11-29T22:21:23+08:00", "epoch": 1795962083.674, "agent": "main", "event": "start", "msg": "多代理系统 MA-2.0 启动，策略 swing_combo，交易池 30 个（加密 30 + 股票永续 0，coingecko+okx），杠杆 1x，同时持仓 4，虚拟本金 10000 USDT，每笔约虚拟权益 100%/4"}
+{"ts": "2026-11-29T22:21:23+08:00", "epoch": 1795962083.888, "agent": "main", "event": "auth_fail", "msg": "无法读取模拟盘账户（密钥错误/不是模拟盘密钥/IP 白名单？）: [50119] API key doesn't exist http=401 path=/api/v5/account/balance"}
