@@ -44,7 +44,7 @@
       "direction": "short",
       "qty": 136729.9,
       "entry": 1.895,
-      "sl": 1.929,
+      "sl": 1.928,
       "tp": 1.846,
       "opened_at": "2026-11-29T04:55:12+08:00",
       "opened_ts": 1795899312.206623,
@@ -63,7 +63,7 @@
       "tp_pct": 0.02573158374054357,
       "tag": "swmom",
       "pos_id": "4140513276399222784",
-      "peak_px": 1.879
+      "peak_px": 1.878
     }
   },
   "day_start_equity": {},
@@ -120,7 +120,7 @@
   "swing_capital_usdt": 10000.0,
   "swing_capital_since": 1794674285.012799,
   "swing_realized_basis": -7001.610332689302,
-  "swing_last_reconcile": 1795889826.3048587,
-  "swing_last_our_upl": 16.407588000000015,
+  "swing_last_reconcile": 1795915357.5885203,
+  "swing_last_our_upl": 23.24408300000017,
   "residual_orders": {}
 }
