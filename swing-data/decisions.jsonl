@@ -85175,3 +85175,8 @@
 {"ts": "2026-12-06T02:49:28+08:00", "epoch": 1796496568.077, "agent": "universe", "event": "ready", "msg": "自动交易池：仅市值前排 USDT 永续（ENABLE_US_STOCKS=0）。共 30 个（加密 30，股票永续 0），来源 coingecko+okx", "source": "coingecko+okx", "crypto": 30, "stocks": 0, "symbols": 30}
 {"ts": "2026-12-06T02:49:28+08:00", "epoch": 1796496568.078, "agent": "main", "event": "start", "msg": "多代理系统 MA-2.0 启动，策略 swing_combo，交易池 30 个（加密 30 + 股票永续 0，coingecko+okx），杠杆 1x，同时持仓 4，虚拟本金 10000 USDT，每笔约虚拟权益 100%/4"}
 {"ts": "2026-12-06T02:49:28+08:00", "epoch": 1796496568.253, "agent": "main", "event": "auth_fail", "msg": "无法读取模拟盘账户（密钥错误/不是模拟盘密钥/IP 白名单？）: [50119] API key doesn't exist http=401 path=/api/v5/account/balance"}
+{"ts": "2026-12-06T09:45:20+08:00", "epoch": 1796521520.401, "agent": "main", "event": "mode", "msg": "OKX 模拟盘模式 (x-simulated-trading: 1)"}
+{"ts": "2026-12-06T09:45:20+08:00", "epoch": 1796521520.588, "agent": "universe", "event": "instruments", "msg": "OKX SWAP 195 条，其中可映射加密 106、股票类 live USDT 永续 0，instCategory 计数 {'1': 131, '3': 56, '4': 8}"}
+{"ts": "2026-12-06T09:45:20+08:00", "epoch": 1796521520.708, "agent": "universe", "event": "ready", "msg": "自动交易池：仅市值前排 USDT 永续（ENABLE_US_STOCKS=0）。共 30 个（加密 30，股票永续 0），来源 coingecko+okx", "source": "coingecko+okx", "crypto": 30, "stocks": 0, "symbols": 30}
+{"ts": "2026-12-06T09:45:20+08:00", "epoch": 1796521520.708, "agent": "main", "event": "start", "msg": "多代理系统 MA-2.0 启动，策略 swing_combo，交易池 30 个（加密 30 + 股票永续 0，coingecko+okx），杠杆 1x，同时持仓 4，虚拟本金 10000 USDT，每笔约虚拟权益 100%/4"}
+{"ts": "2026-12-06T09:45:20+08:00", "epoch": 1796521520.911, "agent": "main", "event": "auth_fail", "msg": "无法读取模拟盘账户（密钥错误/不是模拟盘密钥/IP 白名单？）: [50119] API key doesn't exist http=401 path=/api/v5/account/balance"}
