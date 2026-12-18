@@ -23,8 +23,8 @@
     "SUI-USDT-SWAP",
     "GRAM-USDT-SWAP",
     "HBAR-USDT-SWAP",
-    "SHIB-USDT-SWAP",
     "CRO-USDT-SWAP",
+    "SHIB-USDT-SWAP",
     "ENA-USDT-SWAP",
     "PEPE-USDT-SWAP",
     "AAVE-USDT-SWAP",
@@ -56,8 +56,8 @@
     "SUI-USDT-SWAP",
     "GRAM-USDT-SWAP",
     "HBAR-USDT-SWAP",
-    "SHIB-USDT-SWAP",
     "CRO-USDT-SWAP",
+    "SHIB-USDT-SWAP",
     "ENA-USDT-SWAP",
     "PEPE-USDT-SWAP",
     "AAVE-USDT-SWAP",
@@ -71,6 +71,6 @@
     "JUP-USDT-SWAP",
     "LIT-USDT-SWAP"
   ],
-  "instruments": 195,
+  "instruments": 194,
   "rank_error": ""
 }
