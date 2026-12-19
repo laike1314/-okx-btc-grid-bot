@@ -33,8 +33,8 @@
     "DOT-USDT-SWAP",
     "ALGO-USDT-SWAP",
     "ICP-USDT-SWAP",
-    "ARB-USDT-SWAP",
     "ETC-USDT-SWAP",
+    "ARB-USDT-SWAP",
     "JUP-USDT-SWAP",
     "LIT-USDT-SWAP"
   ],
@@ -66,11 +66,11 @@
     "DOT-USDT-SWAP",
     "ALGO-USDT-SWAP",
     "ICP-USDT-SWAP",
-    "ARB-USDT-SWAP",
     "ETC-USDT-SWAP",
+    "ARB-USDT-SWAP",
     "JUP-USDT-SWAP",
     "LIT-USDT-SWAP"
   ],
-  "instruments": 194,
+  "instruments": 193,
   "rank_error": ""
 }
