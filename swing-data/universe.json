@@ -28,15 +28,15 @@
     "PEPE-USDT-SWAP",
     "ENA-USDT-SWAP",
     "AAVE-USDT-SWAP",
-    "SKY-USDT-SWAP",
     "ASTER-USDT-SWAP",
+    "SKY-USDT-SWAP",
     "ALGO-USDT-SWAP",
     "DOT-USDT-SWAP",
     "ICP-USDT-SWAP",
     "ETC-USDT-SWAP",
     "ARB-USDT-SWAP",
-    "NIGHT-USDT-SWAP",
-    "JUP-USDT-SWAP"
+    "JUP-USDT-SWAP",
+    "NIGHT-USDT-SWAP"
   ],
   "stocks": [],
   "symbols": [
@@ -61,15 +61,15 @@
     "PEPE-USDT-SWAP",
     "ENA-USDT-SWAP",
     "AAVE-USDT-SWAP",
-    "SKY-USDT-SWAP",
     "ASTER-USDT-SWAP",
+    "SKY-USDT-SWAP",
     "ALGO-USDT-SWAP",
     "DOT-USDT-SWAP",
     "ICP-USDT-SWAP",
     "ETC-USDT-SWAP",
     "ARB-USDT-SWAP",
-    "NIGHT-USDT-SWAP",
-    "JUP-USDT-SWAP"
+    "JUP-USDT-SWAP",
+    "NIGHT-USDT-SWAP"
   ],
   "instruments": 192,
   "rank_error": ""
