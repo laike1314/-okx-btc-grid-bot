@@ -30,8 +30,8 @@
     "AAVE-USDT-SWAP",
     "SKY-USDT-SWAP",
     "ASTER-USDT-SWAP",
-    "DOT-USDT-SWAP",
     "ALGO-USDT-SWAP",
+    "DOT-USDT-SWAP",
     "ICP-USDT-SWAP",
     "ETC-USDT-SWAP",
     "ARB-USDT-SWAP",
@@ -63,14 +63,14 @@
     "AAVE-USDT-SWAP",
     "SKY-USDT-SWAP",
     "ASTER-USDT-SWAP",
-    "DOT-USDT-SWAP",
     "ALGO-USDT-SWAP",
+    "DOT-USDT-SWAP",
     "ICP-USDT-SWAP",
     "ETC-USDT-SWAP",
     "ARB-USDT-SWAP",
     "NIGHT-USDT-SWAP",
     "JUP-USDT-SWAP"
   ],
-  "instruments": 193,
+  "instruments": 192,
   "rank_error": ""
 }
